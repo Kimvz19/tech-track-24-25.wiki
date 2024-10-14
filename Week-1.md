@@ -8,3 +8,6 @@ Questions to ask:
 <li> Wat is SVG?</li>
 <li>Which problem was solved?</li>
 </ol>
+
+
+Link : [SVG bron 1](https://www.adobe.com/nl/creativecloud/file-types/image/vector/svg-file.html#:~:text=vragen%20over%20SVG-,Wat%20is%20een%20SVG%2Dbestand%3F,en%20lijnen%20op%20een%20raster.)

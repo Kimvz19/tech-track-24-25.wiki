@@ -1,6 +1,4 @@
 
-# Index of the weeks
-
 <ul>
 <li>Week 1</li>
 <li>Week 2</li>

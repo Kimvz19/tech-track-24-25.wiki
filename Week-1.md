@@ -20,3 +20,6 @@ Bevinden over SVG:
 * Staat voor Scalable Vector Graphics 
 * Vectorbestanden worden opgeslagen via wiskundige formules > punten & lijnen op een rooster 
 * Geschikt voor logo's en complexe online afbeeldingen 
+
+Antwoord op de vragen : 
+resolution-independent, gebruiker kan de foto resizen zonder verlies van kwaliteit

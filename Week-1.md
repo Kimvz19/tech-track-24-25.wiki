@@ -22,4 +22,5 @@ Bevinden over SVG:
 * Geschikt voor logo's en complexe online afbeeldingen 
 
 Antwoord op de hoofdvraag: Waarom SVG? 
+
 -> resolution-independent, gebruiker kan de foto resizen zonder verlies van kwaliteit

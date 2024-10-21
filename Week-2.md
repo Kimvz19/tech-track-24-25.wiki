@@ -4,14 +4,13 @@ Onderzoek naar API Database
 [CDC Covid Data Tracker ](https://covid.cdc.gov/covid-data-tracker/#datatracker-home)
 
 Dit is mijn API dataset die ik wil gebruiken voor mijn onderzoek.
-Tip van Danny: timeline om dat op een tijdslijn weer te geven
+Tip van Danny: 
+* Een interessante invalshoek zoeken > wat is informatief om weer te geven? Zijn er verbanden?
+* Us vs Ned > misschien hoeveelheid vaccinaties vs geen 
+* Is er een verband tussen geen vaccinaties, hoeveelheid deaths & hospitalizations? 
 
-Hoe is de verspreiding van COVID-19 gevallen geëvolueerd in de VS van 2020 tot nu?
-Filter mogelijkheden : 
-* vaccinations 
-* hospitalizations
-* deaths 
-* geographic area's
+Onderzoeksvragen : 
+1. Is er een verband tussen wel & geen vaccinaties in de hoeveelheid deaths & hospitalisations (vergelijking tussen Ned en US) ? 
 
 
 

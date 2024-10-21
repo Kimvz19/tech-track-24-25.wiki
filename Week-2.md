@@ -11,7 +11,7 @@ Tip van Danny:
 
 Onderzoeksvragen : 
 1. Is er een verband tussen wel & geen vaccinaties in de hoeveelheid deaths & hospitalisations (vergelijking tussen Ned en US) ? 
-
+2. Zijn er gebieden in de vs waar wel en niet wordt gevaccineerd, & is dit terug te lezen in de data?
 
 
 ## Dinsdag 22 oktober

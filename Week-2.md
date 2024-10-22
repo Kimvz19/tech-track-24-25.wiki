@@ -15,5 +15,7 @@ Onderzoeksvragen :
 
 
 ## Dinsdag 22 oktober
+Op dinsdag kwamen er 2 gastsprekers op bezoek. 1 van deze gastspreeksters had een datavisualisatie met als bron Api van Naturalis. Dit bracht mij op een idee om ook een onderwerp te kiezen met als bron Naturalis. Ik ben de website gaan bekijken op zoek naar een interessant onderwerp waar Naturalis veel data over heeft zodat ik genoeg elementen heb om mee te werken in verband met filters en zoek opdrachten. 
+
 ## Woensdag & donderdag
 ## Vrijdag 25 oktober

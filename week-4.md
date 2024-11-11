@@ -43,8 +43,6 @@ Ik ben dataFetch opnieuw gaan doornemen. Heb ik alles goed doorgelopen? Nee, ik 
 </details>
 
 
-***
-
 
 <details>
   <summary>API begrijpen</summary>

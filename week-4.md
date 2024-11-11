@@ -41,7 +41,7 @@ Ik ben dataFetch opnieuw gaan doornemen. Heb ik alles goed doorgelopen? Nee, ik 
 ***
 #### API begrijpen
 De API bestaat uit 14 Columns
-1) indicator : 
+1) indicator : (als er extra tijd is, onderzoek doen naar welke symptomen hieronder vallen)
 - Symptoms of Anxiety Disorder
 - Symptoms of Anxiety Disorder or Depressive Disorder
 - Symptoms of Depressive Disorder

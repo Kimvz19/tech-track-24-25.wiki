@@ -1,3 +1,2 @@
-## Starten met eigen project
-
-Mijn eigen onderzoek gaat over de py
+## Maandag 11 november
+Tijdens deze les is er besproken wat de eisen zijn voor het technisch onderzoek. 

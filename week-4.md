@@ -32,6 +32,7 @@ Door deze keuze moet ik specifieke data gaan inladen die ik wil gebruiken.
 Link : https://support.socrata.com/hc/en-us/articles/202949268-How-to-query-more-than-1000-rows-of-a-dataset > Door gebruik te maken van $limit, kun je een limiet stellen aan de hoeveelheid rows die gaan worden weergegeven. 
 
 ***
+#### Wat ging er fout bij het inladen van API + de oplossing
 De API inladen ging niet volledig foutloos. Als eerst heb ik de opdracht uit week1 Datafetch opnieuw doorgenomen. De code die ik hier had geschreven was javascript. In de les had ik aangenomen dat je componenten aanmaakt in svelte, hierin maakte ik de fout om js in svelte te schrijven zonder de tag <script> te hebben gebruikt. Ook kwam ik er later achter dat als ik data zou willen gebruiken, moet ik "onmount" toepassen. 
 
 Hoe ben ik hierachter gekomen? 

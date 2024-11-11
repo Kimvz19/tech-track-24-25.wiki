@@ -29,3 +29,5 @@ De uitgever is Nationaal Centrum voor Gezondheidsstatistieken
 Ik ga de API gebruiken, alleen ik loop tegen 1 probleem aan. De API bestaat uit 16.794 rows, maar ik kan maar 1000 rows inladen. 
 Door deze keuze moet ik specifieke data gaan inladen die ik wil gebruiken. 
 
+Link : https://support.socrata.com/hc/en-us/articles/202949268-How-to-query-more-than-1000-rows-of-a-dataset > Door gebruik te maken van $limit, kun je een limiet stellen aan de hoeveelheid rows die gaan worden weergegeven. 
+

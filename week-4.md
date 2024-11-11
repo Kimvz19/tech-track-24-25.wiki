@@ -47,6 +47,8 @@ Ik ben dataFetch opnieuw gaan doornemen. Heb ik alles goed doorgelopen? Nee, ik 
 <details>
   <summary>API begrijpen</summary>
 
+
+***
 De API bestaat uit 14 Columns
 1) indicator : (als er extra tijd is, onderzoek doen naar welke symptomen hieronder vallen)
 - Symptoms of Anxiety Disorder
@@ -58,6 +60,19 @@ De API bestaat uit 14 Columns
 - by education
 - by race/hispanic ethnicity 
 - by state
+
+3)
+4) 
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
 
 </details>
 

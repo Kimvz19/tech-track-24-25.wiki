@@ -26,5 +26,6 @@ Het onderwerp van de API gaat over de mentale gevolgen van Covid-19 in Amerikaan
 De uitgever is Nationaal Centrum voor Gezondheidsstatistieken 
 
 ### API inladen 
-Ik ga de API gebruiken, alleen ik loop tegen 1 probleem aan. De API 
+Ik ga de API gebruiken, alleen ik loop tegen 1 probleem aan. De API bestaat uit 16.794 rows, maar ik kan maar 1000 rows inladen. 
+Door deze keuze moet ik specifieke data gaan inladen die ik wil gebruiken. 
 

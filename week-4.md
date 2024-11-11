@@ -15,3 +15,9 @@ Het stappenplan:
 8) styling toevoegen aan het gemaakte product tot nu toe
 9) onderzoek bijhouden
 10) product afmaken, zorgen dat de code clean is en geen foutmeldingen
+
+
+
+### De API die ik ga gebruiken
+De link naar de API : https://data.cdc.gov/NCHS/Indicators-of-Anxiety-or-Depression-Based-on-Repor/8pt5-q6wp/about_data
+De API is dynamisch want hij wordt geupdate op basis een time period. 

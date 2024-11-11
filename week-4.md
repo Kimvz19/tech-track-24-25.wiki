@@ -18,6 +18,32 @@ Het stappenplan:
 
 
 
+<details>
+  <summary> API linken & werkende maken </summary>
+
+### De API die ik ga gebruiken
+De link naar de API : https://data.cdc.gov/NCHS/Indicators-of-Anxiety-or-Depression-Based-on-Repor/8pt5-q6wp/about_data
+De API is dynamisch, de dataset is online vanaf 2020 en wordt sinds dat jaar elke time periode geupdate!
+
+Het onderwerp van de API gaat over de mentale gevolgen van Covid-19 in Amerikaanse huishoudens. 
+De uitgever is Nationaal Centrum voor Gezondheidsstatistieken 
+
+### API inladen 
+Ik ga de API gebruiken, alleen ik loop tegen 1 probleem aan. De API bestaat uit 16.794 rows, maar ik kan maar 1000 rows inladen. 
+Door deze keuze moet ik specifieke data gaan inladen die ik wil gebruiken. 
+
+Link : https://support.socrata.com/hc/en-us/articles/202949268-How-to-query-more-than-1000-rows-of-a-dataset > Door gebruik te maken van $limit, kun je een limiet stellen aan de hoeveelheid rows die gaan worden weergegeven. 
+
+***
+#### Wat ging er fout bij het inladen van API + de oplossing
+De API inladen ging niet volledig foutloos. Als eerst heb ik de opdracht uit week1 Datafetch opnieuw doorgenomen. De code die ik hier had geschreven was javascript. In de les had ik aangenomen dat je componenten aanmaakt in svelte, hierin maakte ik de fout om js in svelte te schrijven zonder de tag <script> te hebben gebruikt. Ook kwam ik er later achter dat als ik data zou willen gebruiken, moet ik "onmount" toepassen. 
+
+Hoe ben ik hierachter gekomen? 
+Ik ben dataFetch opnieuw gaan doornemen. Heb ik alles goed doorgelopen? Nee, ik was vergeten de js bestand te linken met de Html. Een heel klein foutje wat een grote impact heeft. Ik heb de Svelte pages verwijderd, heb 2 nieuwe js bestanden aangemaakt, heb deze correct gelinkt en de API werd juist ingeladen ✅
+  
+</details>
+
+
 ### De API die ik ga gebruiken
 De link naar de API : https://data.cdc.gov/NCHS/Indicators-of-Anxiety-or-Depression-Based-on-Repor/8pt5-q6wp/about_data
 De API is dynamisch, de dataset is online vanaf 2020 en wordt sinds dat jaar elke time periode geupdate!

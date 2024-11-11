@@ -1,3 +1,13 @@
 ## Maandag 11 november
 Tijdens deze les is er besproken wat de eisen zijn voor het technisch onderzoek. 
 Het onderzoek moet een onderzoeksvraag bevatten, hypothese en een conclusie. 
+
+Ik ben in deze les een stappenplan gaan maken over hoe ik mijn onderzoek ga uitvoeren. In de eerste 3 weken heb ik veel geleerd over API linken, werken met filters, svelte, D3, data joins, scales, werken met axes & ticks.
+
+Het stappenplan:
+1) API gevonden, API begrijpen, API linken aan svelte (map)
+2) D3 chart uitkiezen die het beste past bij mijn onderzoek, deze keuze onderbouwen
+3) D3 koppelen met de svelte map, componenten aanmaken
+4) Werken met scales, kijken om de D3 component verder uit te werken
+5) filter opties toevoegen
+6) filter opties werkende maken & koppelen aan de D3

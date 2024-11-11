@@ -11,3 +11,7 @@ Het stappenplan:
 4) Werken met scales, kijken om de D3 component verder uit te werken
 5) filter opties toevoegen
 6) filter opties werkende maken & koppelen aan de D3
+7) Product (volledig met alle filters in de D3 component) uitwerken
+8) styling toevoegen aan het gemaakte product tot nu toe
+9) onderzoek bijhouden
+10) product afmaken, zorgen dat de code clean is en geen foutmeldingen

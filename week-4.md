@@ -37,3 +37,8 @@ De API inladen ging niet volledig foutloos. Als eerst heb ik de opdracht uit wee
 
 Hoe ben ik hierachter gekomen? 
 Ik ben dataFetch opnieuw gaan doornemen. Heb ik alles goed doorgelopen? Nee, ik was vergeten de js bestand te linken met de Html. Een heel klein foutje wat een grote impact heeft. Ik heb de Svelte pages verwijderd, heb 2 nieuwe js bestanden aangemaakt, heb deze correct gelinkt en de API werd juist ingeladen ✅
+
+***
+#### API begrijpen
+
+

@@ -48,5 +48,7 @@ De API bestaat uit 14 Columns
 
 2) Group : 
 - by age
-- 
+- by education
+- by race/hispanic ethnicity 
+- by state
 

@@ -46,3 +46,7 @@ De API bestaat uit 14 Columns
 - Symptoms of Anxiety Disorder or Depressive Disorder
 - Symptoms of Depressive Disorder
 
+2) Group : 
+- by age
+- 
+

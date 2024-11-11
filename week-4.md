@@ -20,4 +20,8 @@ Het stappenplan:
 
 ### De API die ik ga gebruiken
 De link naar de API : https://data.cdc.gov/NCHS/Indicators-of-Anxiety-or-Depression-Based-on-Repor/8pt5-q6wp/about_data
-De API is dynamisch want hij wordt geupdate op basis een time period. 
+De API is dynamisch, de dataset is online vanaf 2020 en wordt sinds dat jaar elke time periode geupdate!
+
+Het onderwerp van de API gaat over de mentale gevolgen van Covid-19 in Amerikaanse huishoudens. 
+De uitgever is Nationaal Centrum voor Gezondheidsstatistieken 
+

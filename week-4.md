@@ -25,3 +25,6 @@ De API is dynamisch, de dataset is online vanaf 2020 en wordt sinds dat jaar elk
 Het onderwerp van de API gaat over de mentale gevolgen van Covid-19 in Amerikaanse huishoudens. 
 De uitgever is Nationaal Centrum voor Gezondheidsstatistieken 
 
+### API inladen 
+Ik ga de API gebruiken, alleen ik loop tegen 1 probleem aan. De API 
+
